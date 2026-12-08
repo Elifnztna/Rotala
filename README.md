@@ -19,14 +19,16 @@ Programlamaya Giriş dersi kapsamında Python ve Streamlit kullanılarak gelişt
 
 ## Nasıl Çalıştırılır?
 
-1. Bilgisayarda Python 3 ve Visual Studio Code kurulu olmalıdır.
-2. VS Code üzerinden Python eklentisi yüklenmelidir.
-3. Proje dosyaları indirilip ZIP'ten çıkarılmalıdır.
-4. Rotala klasörü VS Code üzerinden açılmalıdır.
-5. `app.py` dosyası açılarak sağ üst köşedeki ▶ düğmesine basılmalıdır.
-6. Gerekli kütüphane yüklendikten sonra uygulama tarayıcıda açılır.
+1. Bilgisayarınızda Python ve Visual Studio Code kurulu olmalıdır.
+2. GitHub üzerinden Code > Download ZIP seçeneği ile projeyi indirin.
+3. ZIP dosyasını ayıklayın ve proje klasörünü VS Code ile açın.
+4. Microsoft Python eklentisinin kurulu olduğundan emin olun.
+5. Terminal > New Terminal seçeneği ile terminali açın.
+6. app.py dosyasını açın ve sağ üst köşedeki Run Python File (▶) butonuna basın.
+7. İlk çalıştırmada gerekli kütüphaneler otomatik olarak kurulur. Kurulumun tamamlanmasını bekleyin.
+8. Uygulama tarayıcı üzerinden açılır.
 
-Otomatik kurulum Windows işletim sistemine yöneliktir. İlk kurulumda internet bağlantısı gereklidir.
+Not: İlk kurulum için internet bağlantısı gereklidir.
 
 ## Kod Yapısı
 
